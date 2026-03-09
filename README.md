@@ -1,4 +1,4 @@
-# FastTTS &mdash; Fast Test-Time Scaling
+# FastTTS: A Serving Framework for Test-Time Scaling on the Edge
 
 [Paper](https://arxiv.org/pdf/2509.00195) | [Code](https://github.com/ihc-fan-lab/FastTTS) | [Project Page](https://example.com/project)
 
@@ -16,6 +16,7 @@ Key design choices:
 
 - [ ] Add the asymmetric multi-model memory allocation implementation
 - [ ] Add benchmark utility
+- [ ] Add intelligent speculative candidate selection
 
 ---
 
@@ -294,4 +295,4 @@ Per-request search parameters. Create via `SearchConfig(...)` or `fasttts.create
 
 ## Acknowledgment
 
-We acknowledge [Hugging Face Search and Learn](https://github.com/huggingface/search-and-learn) for their recipes and scripts to scale inference-time compute of open models.
+This project adapts some parts of the code from [Hugging Face Search and Learn](https://github.com/huggingface/search-and-learn). We thank the Hugging Face team for their contribution.
